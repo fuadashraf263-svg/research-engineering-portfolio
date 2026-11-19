@@ -38,3 +38,8 @@ Proposals, plans, dossiers, and working manuscripts are research-stage material.
 - [Axiomata units.py](software/axiomata/units.py) — source code; unit semantics.
 
 The IELTS Academic scorecard is published separately as a redacted image in the [profile repository](https://github.com/fuadashraf263-svg/fuadashraf263-svg/blob/main/credentials/IELTS_Academic_Public_Redacted.png).
+
+
+This snapshot adds **50 original files** preserved byte-for-byte: 18 Python source/conformance files and 4 design/evidence references (22 source files total), plus 6 CSV/JSON data files, and 11 figures in both PNG and SVG formats. It is a research and engineering portfolio artifact, not a validated product or safety-qualified design.
+
+
