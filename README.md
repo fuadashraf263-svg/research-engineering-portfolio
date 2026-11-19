@@ -43,3 +43,10 @@ The IELTS Academic scorecard is published separately as a redacted image in the 
 This snapshot adds **50 original files** preserved byte-for-byte: 18 Python source/conformance files and 4 design/evidence references (22 source files total), plus 6 CSV/JSON data files, and 11 figures in both PNG and SVG formats. It is a research and engineering portfolio artifact, not a validated product or safety-qualified design.
 
 
+
+## EngiDraw Verified software snapshot (August 2026)
+
+- [Complete application source](software/engidraw-verified/) — 85 public source/configuration/example/test files from the original project, with its private hosting file omitted and documented in the publication notes.
+- [Publication notes](software/engidraw-verified/PUBLICATION_NOTES.md) explain the private hosting configuration omitted from this public copy and what was changed for a self-contained source snapshot.
+
+The application describes its own validation boundary: automated checks do not establish engineering safety, code compliance, manufacturability, or physical performance. The publication copy was not rebuilt or tested as part of this upload.
